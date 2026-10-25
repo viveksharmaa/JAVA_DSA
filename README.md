@@ -42,6 +42,7 @@
 | [0274-h-index](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0275-h-index-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0312-burst-balloons](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0322-coin-change) |
 | [0330-patching-array](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0330-patching-array) |
 | [0347-top-k-frequent-elements](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0347-top-k-frequent-elements) |
@@ -303,6 +304,7 @@
 | [0213-house-robber-ii](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0312-burst-balloons](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0354-russian-doll-envelopes) |
 | [0376-wiggle-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0376-wiggle-subsequence) |
