@@ -79,6 +79,7 @@
 | [1710-maximum-units-on-a-truck](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
 | [3524-find-x-value-of-array-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3524-find-x-value-of-array-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -493,4 +494,8 @@
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
