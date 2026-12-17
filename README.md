@@ -107,6 +107,7 @@
 | [0292-nim-game](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0292-nim-game) |
 | [0509-fibonacci-number](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0509-fibonacci-number) |
 | [3524-find-x-value-of-array-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3524-find-x-value-of-array-i) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Brainteaser
 |  |
 | ------- |
@@ -488,4 +489,8 @@
 | [0354-russian-doll-envelopes](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0354-russian-doll-envelopes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Number Theory
+|  |
+| ------- |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 <!---LeetCode Topics End-->
