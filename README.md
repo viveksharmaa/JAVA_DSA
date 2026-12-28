@@ -79,6 +79,7 @@
 | [1710-maximum-units-on-a-truck](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
 | [3524-find-x-value-of-array-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3524-find-x-value-of-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -97,6 +98,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -231,6 +233,7 @@
 | [1029-two-city-scheduling](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1029-two-city-scheduling) |
 | [1051-height-checker](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1051-height-checker) |
 | [1710-maximum-units-on-a-truck](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1710-maximum-units-on-a-truck) |
+| [3842-toggle-light-bulbs](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Interactive
 |  |
 | ------- |
@@ -505,5 +508,6 @@
 ## Simulation
 |  |
 | ------- |
+| [3842-toggle-light-bulbs](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
