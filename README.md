@@ -110,6 +110,7 @@
 | [0509-fibonacci-number](https://github.com/viveksharmaa/JAVA_DSA/tree/master/0509-fibonacci-number) |
 | [3524-find-x-value-of-array-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3524-find-x-value-of-array-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3894-traffic-signal-color](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -156,6 +157,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3894-traffic-signal-color](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -500,4 +502,8 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
