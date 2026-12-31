@@ -510,4 +510,8 @@
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
