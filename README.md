@@ -97,6 +97,7 @@
 | [1027-longest-arithmetic-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1027-longest-arithmetic-subsequence) |
 | [1207-unique-number-of-occurrences](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -158,6 +159,7 @@
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/viveksharmaa/JAVA_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/viveksharmaa/JAVA_DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3894-traffic-signal-color](https://github.com/viveksharmaa/JAVA_DSA/tree/master/3894-traffic-signal-color) |
 ## Backtracking
